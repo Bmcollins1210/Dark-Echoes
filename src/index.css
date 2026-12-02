@@ -1,0 +1,106 @@
+/* General page styling */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #121212;
+  color: white;
+}
+
+/* Application header */
+header {
+  padding: 15px;
+  border-bottom: 1px solid gray;
+}
+
+header h1 {
+  margin: 0;
+}
+
+/* Main application layout */
+main {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  margin-top: 20px;
+}
+
+/* Episode list section */
+.episodes {
+  flex: 1;
+}
+
+/* Episode list */
+.episodes ol {
+  list-style-position: inside;
+  padding: 0;
+  margin: 0;
+}
+
+/* Individual episode boxes */
+.episodes li {
+  border: 1px solid gray;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  background-color: #222222;
+  cursor: pointer;
+}
+
+/* Hover over an episode */
+.episodes li:hover {
+  background-color: #444444;
+}
+
+/* Highlight the selected episode */
+.episodes li.selected {
+  background-color: #555555;
+  border-color: white;
+  font-weight: bold;
+}
+
+/* Episode details section */
+.details {
+  flex: 2;
+  padding: 20px;
+  border: 1px solid gray;
+  border-radius: 5px;
+  background-color: #222222;
+}
+
+/* Episode description */
+.details p {
+  line-height: 1.6;
+}
+
+/* Watch now button */
+button {
+  background-color: white;
+  color: black;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Button hover effect */
+button:hover {
+  background-color: #cccccc;
+}
+
+/* Smaller screen layout */
+@media (max-width: 600px) {
+  main {
+    flex-direction: column;
+  }
+
+  .episodes,
+  .details {
+    width: 100%;
+  }
+}
